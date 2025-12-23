@@ -1,0 +1,6 @@
+config:
+  aws:region: us-east-1
+  global-banking-infrastructure:environmentSuffix: dev
+  global-banking-infrastructure:enableMultiRegion: false
+  global-banking-infrastructure:enablePciCompliance: true
+  global-banking-infrastructure:vpcCidr: 10.29.0.0/16

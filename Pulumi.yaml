@@ -1,0 +1,8 @@
+name: global-banking-infrastructure
+runtime: nodejs
+description: Multi-region AWS infrastructure for a banking platform
+
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: typescript
